@@ -1,0 +1,9 @@
+{
+  "app": "Charge Alert",
+  "version": "3.0",
+  "apk": "https://sayedibrahem601.github.io/charge-alert/ChargeAlert-v3.apk",
+  "size_bytes": 751005,
+  "sha256": "c552318c83871b49dc3c2f99c163c8b0e237b947b240c072a62314b50852b887",
+  "notes_ar": "اللغة العربية والإنجليزية، وكتابة النسبة يدوي مع المؤشر",
+  "notes_en": "Arabic and English languages, typed percentage box with the slider"
+}
